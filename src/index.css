@@ -1,0 +1,15 @@
+/*
+ * Layer order: vendor CSS first, so Tailwind utilities can override Bootstrap/Font Awesome defaults.
+ * Bootstrap itself is loaded from ./styles/bootstrap.scss (imported in main.jsx) into the vendor layer.
+ * Tailwind is loaded without Preflight, so its reset does not override Bootstrap/reference styles.
+ */
+@layer theme, vendor, base, components, utilities;
+
+@import "font-awesome/css/font-awesome.min.css" layer(vendor);
+@import "slick-carousel/slick/slick.css" layer(vendor);
+@import "slick-carousel/slick/slick-theme.css" layer(vendor);
+@import "tailwindcss/theme.css" layer(theme);
+@import "tailwindcss/utilities.css" layer(utilities);
+
+@import "./styles/variables.css";
+@import "./styles/global.css";

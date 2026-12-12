@@ -1,0 +1,33 @@
+/* Base rules loaded by the reference site on top of Bootstrap 5 (normalize.css + site body rules) */
+@layer base {
+  html {
+    @apply leading-[1.15] [-webkit-text-size-adjust:100%];
+  }
+
+  html,
+  body {
+    @apply w-full overflow-x-hidden;
+  }
+
+  body {
+    @apply m-0 bg-background;
+  }
+
+  /* margin: 0 already comes from Bootstrap's reboot; repeating it here would override .form-check-input margins */
+  button,
+  input,
+  optgroup,
+  select,
+  textarea {
+    @apply text-[100%] leading-[1.15] [font-family:inherit];
+  }
+
+  /* Thin scrollbars (sidebar, page) */
+  ::-webkit-scrollbar {
+    @apply w-[0.3em] h-[0.3em];
+  }
+
+  ::-webkit-scrollbar-thumb {
+    @apply bg-scrollbar rounded-[50px];
+  }
+}

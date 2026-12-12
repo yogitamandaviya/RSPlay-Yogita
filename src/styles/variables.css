@@ -1,0 +1,42 @@
+/*
+ * Colors extracted from https://www.rsplay.org/.
+ * Declared in @theme so Tailwind generates utilities from them (bg-primary, text-secondary, border-secondary, ...)
+ * and also outputs them as regular :root variables (var(--color-primary), ...).
+ */
+@theme {
+  /* Colors */
+  --color-primary: #072c50; /* header background */
+  --color-secondary: #fec733; /* login border/hover, mobile strip gradient start */
+  --color-secondary-dark: #fbac40; /* mobile strip gradient end */
+  --color-background: #f8f7fa; /* page background */
+  --color-text: #1f2c38; /* header text, sports icon circle */
+  --color-dark: #111020; /* login button background */
+  --color-shadow: #ababab; /* login button drop shadow */
+  --color-white: #ffffff;
+  --color-black: #000000;
+  --color-marquee: #eaad07; /* welcome marquee strip background */
+  --color-success: #05960b; /* sidebar sports tree hover gradient start */
+  --color-switch-focus: #225b25; /* dark theme switch focus border */
+  --color-fade: #18162a00; /* transparent end of the sidebar hover gradients */
+  --color-scrollbar: #424242; /* scrollbar thumb */
+  --color-border: #d9d9d9; /* event list separators */
+  --color-muted: #858585; /* 1 / X / 2 header badges */
+  --color-live: #ca1616; /* "Live" badge */
+  --color-back: #72bbef; /* back odds cell */
+  --color-lay: #faa9ba; /* lay odds cell */
+  --color-suspended: #ff6464; /* "SUSPENDED" overlay text */
+  --color-divider: #606060; /* partners box bottom border */
+  --color-footer-text: #797979; /* footer description text */
+
+  /* Animations */
+  --animate-marquee: marquee var(--marquee-duration, 20s) linear infinite;
+
+  @keyframes marquee {
+    0% {
+      transform: translateX(0%);
+    }
+    100% {
+      transform: translateX(-100%);
+    }
+  }
+}
